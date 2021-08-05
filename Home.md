@@ -1,1 +1,1 @@
-# Welcome to the Twitch-Blizzbot wiki!
+Welcome to the Twitch-Blizzbot wiki!

@@ -1,9 +1,14 @@
 [Homepage](Home)
 
 
-Deutsch 
+1. Deutsch 
 
-1.Konfiguration
-2.Console
-3.Discord 
-4.Twitch
+> Konfiguration <br>
+
+> Commands <br>
+
+Console <br>
+Discord <br>
+Twitch <br>
+
+2. English

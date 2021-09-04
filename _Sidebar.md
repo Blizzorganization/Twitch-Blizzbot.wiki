@@ -1,15 +1,19 @@
-Deutsch 
+# Deutsch 
 
 > Konfiguration
+* config
 
+> Commands
 * Console
 * Discord
 * Twitch 
 
-English 
+# English 
 
 > Konfiguration
+* config
 
+> Commands
 * Console
 * Discord
 * Twitch 

@@ -1,5 +1,15 @@
 Deutsch 
 
+> Konfiguration
+
+* Console
+* Discord
+* Twitch 
+
 English 
 
-spe
+> Konfiguration
+
+* Console
+* Discord
+* Twitch 

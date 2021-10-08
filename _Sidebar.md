@@ -13,7 +13,7 @@
 # English 
 
 > Konfiguration
-* [config](EN|Konfiguration)
+* [config](EN|Configuration)
 
 > Commands
 * [Console](EN|Console)

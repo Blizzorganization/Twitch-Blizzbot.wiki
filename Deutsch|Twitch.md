@@ -7,7 +7,6 @@
 
 # **Die Gebiete** 
 
-
 ## **Alias**
 
 > **In diesem Bereich wird erklärt wie man einen Alias für einen Befehl erstellt.**

@@ -11,16 +11,16 @@
 
 > **Here is shown how this works with the blacklist**
 
-Here are commands: -> [Blacklist](EN|T Blacklist)
+Here are commands: -> [Blacklist](EN|T_Blacklist)
 
 ## **Monthly watch time**
 
 > **With this you can check how long someone has been watching in the month**
 
-Here are commands: -> [monthly](EN|D Watch)
+Here are commands: -> [monthly](EN|D_Watch)
 
 ## **User commands**
 
 > **Here is a small overview of which commands can be used by everyone**
 
-Here it goes to commands: -> [Command](EN|D user)
+Here it goes to commands: -> [Command](EN|D_user)

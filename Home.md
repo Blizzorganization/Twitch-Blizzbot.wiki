@@ -1,4 +1,5 @@
 # **Welcome to the Twitch-Blizzbot wiki!**
+<br>
 
 ## **Deutsch**
 
@@ -12,7 +13,7 @@ Hier finden sie die Dokumentation -> [Wiki]()
 <br>
 <br>
 
-#
+
 ## **English**
 
 
@@ -23,3 +24,5 @@ You can find the license in the -> [LICENSE](https://github.com/Blizzor/Twitch-B
 <br>
 
 Here you can find the documentation -> [Wiki]()
+<br>
+<br>

@@ -50,8 +50,8 @@ watchtimechannel -> Here you have to enter the name from the Twitch part where t
 evalUsers -> Here you have to specify the user ID which Discord user should have all rights to the bot
     e.g. ["523963492408229888", "523963492408229888"]
 ```
-> ** This allows you to run remote code and you should be careful who has access <br>
-because you have access to all data from the bot and the host system **
+> **This allows you to run remote code and you should be careful who has access <br>
+because you have access to all data from the bot and the host system**
 ### **Channel**
 ```
 blacklist -> The channel in which the blacklist is displayed is specified here

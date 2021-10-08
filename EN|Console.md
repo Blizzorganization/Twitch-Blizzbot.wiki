@@ -11,4 +11,4 @@
 
 > **Here you can see which commands are possible in the console**
 
-Here you can find commands: -> [Commands](file)
+Here you can find commands: -> [Commands](EN|C)

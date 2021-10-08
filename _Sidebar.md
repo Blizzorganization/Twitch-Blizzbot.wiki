@@ -3,19 +3,19 @@
 # Deutsch 
 
 > Konfiguration
-* config
+* [config](Deutsch|Konfiguration)
 
 > Commands
-* Console
-* Discord
-* Twitch 
+* [Console](Deutsch|Console)
+* [Discord](Deutsch|Discord)
+* [Twitch](Deutsch|Twitch)
 
 # English 
 
 > Konfiguration
-* config
+* [config](English|Configuration)
 
 > Commands
-* Console
-* Discord
-* Twitch 
+* [Console](English|Console)
+* [Discord](English|Discord)
+* [Twitch](English|Twitch)

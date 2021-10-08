@@ -11,4 +11,4 @@
 
 > **Hier sieht man welche Befehle in der Konsole möglich sind**
 
-Hier geht es zu Befehlen: -> [Commands](Datei)
+Hier geht es zu Befehlen: -> [Commands](DE|C)

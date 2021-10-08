@@ -33,7 +33,6 @@ Hier geht es zu den Befehlen: -> [Permante Command](Datei)
 Hier geht es zu den Befehlen: -> [Blacklist](Datei)
 
 ## **Hilfe**
-
 > **Hier wird gezeigt was die einzelnen Hilfe Commands machen**
 
 Hier geht es zu den Befehlen: -> [Hilfe](Datei)

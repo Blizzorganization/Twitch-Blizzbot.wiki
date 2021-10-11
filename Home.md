@@ -7,9 +7,7 @@ Die Grundlegenden Informationen finden sie in der -> [LIESMICH](https://github.c
 <br>
 
 Die Lizenz finden sie in der -> [LIZENZ](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/LICENSE.md)
-<br>
 
-Hier finden sie die Dokumentation -> [Wiki]()
 <br>
 <br>
 
@@ -21,8 +19,6 @@ The basic information can be found in -> [README](https://github.com/Blizzor/Twi
 <br>
 
 You can find the license in the -> [LICENSE](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/LICENSE.md)
-<br>
 
-Here you can find the documentation -> [Wiki]()
 <br>
 <br>

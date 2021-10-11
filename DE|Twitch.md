@@ -32,7 +32,7 @@ Hier geht es zu den Befehlen: -> [PermanteCommand](DE|T_Command2)
 
 Hier geht es zu den Befehlen: -> [Blacklist](DE|T_Blacklist)
 
-**Hilfe**
+## **Hilfe**
 
 > **Hier wird gezeigt was die einzelnen Hilfe Commands machen**
 

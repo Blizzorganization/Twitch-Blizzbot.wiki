@@ -29,7 +29,7 @@
     z.B !cdel !test
 ```
 ## **Counter Befehle**
-----
+
 ### **Erstellen eines neuen Counters**
 ```
 !addcounter <name> [erhöhung] [startwert]

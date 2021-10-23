@@ -15,7 +15,7 @@ channels -> Hier gibst du an auf welchem Twitchchanel der Bot arbeiten soll
 #### Raidminutes
 ```
 Hier gibts du die Minutenzahl wie lange der Raidmodus aktiv sein soll 
- da heißt wie viel Zeit zwischwn aktivieren und deaktivieren vergeht
+ da heißt wie viel Zeit zwischen aktivieren und deaktivieren vergeht
 ```
 #### Cooldown
 ```

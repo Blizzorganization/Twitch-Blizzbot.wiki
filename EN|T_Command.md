@@ -38,13 +38,23 @@
 !add !test ... ... {counter: tree}... ...
     e.g. !add !test this is the {counter: tree}test
 ```
+### **Change a Counter**
+```
+!editcounter <name> inc (number)
+    e.g. !editcounter inc tree 1
+```
+> Changes who the counter increases by
+```
+!editcounter <name> val (number)
+    e.g. !editcounter val tree 1
+```
+> Changes the counter number to the entered value
 ### **Delete a counter**
 ```
 !delcounter <name>
     e.g. !delcounter tree
 ```
 ## **Transfer function**
-
 ```
 !transfer (name of command)
     e.g. !transfer !test

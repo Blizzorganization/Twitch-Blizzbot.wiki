@@ -2,7 +2,7 @@
 
 ## **Twitch**
 
-### ** Enter the data for the bot **
+### **Enter the data for the bot**
 ```
 username -> Here you enter the bot's username as it should be displayed
 ---

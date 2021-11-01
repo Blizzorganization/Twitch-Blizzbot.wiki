@@ -40,6 +40,17 @@
 !add !test ... ... {counter:baum}... ...
     z.B !add !test das ist der {counter:baum}Test
 ```
+### **Ändern eines Counters**
+```
+!editcounter <name> inc (zahl)
+    z.B !editcounter inc baum 1 
+```
+> Ändert den wer um den sich der Counter erhöht
+```
+!editcounter <name> val (zahl)
+    z.B !editcounter val baum 1 
+```
+> Ändert die Counterzahl auf den eingegebenen Wert
 ### **Löschen eines Counters**
 ```
 !delcounter <name>

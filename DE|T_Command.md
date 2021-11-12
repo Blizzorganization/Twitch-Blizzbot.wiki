@@ -62,11 +62,12 @@
 !transfer (name vom command)
     z.B !transfer !test
 ```
+> **Um einen Command vom Public Custom Command (alle Nutzer) <br> in den internen  Bereich (nur Moderatoren) zu verschieben 
+und anders rum**
+
 ## **Rename Funktion**
 > Überträgt die Watchtime vom alten auf den neuen Namen
 ```
 !rename (oldname)
     z.B !rename Blizzor96
 ```
-> **Um einen Command vom Public Custom Command (alle Nutzer) <br> in den internen  Bereich (nur Moderatoren) zu verschieben 
-und anders rum**

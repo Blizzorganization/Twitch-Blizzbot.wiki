@@ -20,9 +20,9 @@
 	!settitle
 ### **Gibt einen kleinen Shoutout das den streamer der geraidet hat (Mod only)**
 	!shoutout
-### **Rename function**
-> transfers the watchtime from the old to the new name
+### **Rename Funktion**
+> überträgt die Watchtime vom alten auf den neuen Namen
 ```
 !rename (oldname)
-    e.g. !rename blizzor96
+z.B !rename Blizzor96
 ```

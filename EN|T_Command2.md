@@ -18,5 +18,11 @@
     !watchtime
 ### **Sets the title (Mod only)**
     !settitle
-### ** Gbt a little shoutout that the streamer who raided (only mod)
+### **a little shoutout that the streamer who raided (only mod)**
     !shoutout
+### **Rename function**
+> transfers the watchtime from the old to the new name
+```
+!rename (oldname)
+    e.g. !rename blizzor96
+```

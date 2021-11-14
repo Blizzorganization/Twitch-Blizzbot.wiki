@@ -24,7 +24,7 @@ Here are the commands: -> [Command](EN|T_Command)
 
 > **Here you can see a small explanation of what the programmed commands are and what they are there for**
 
-Here are the commands: -> [Permante Command](DE|T_Command2)
+Here are the commands: -> [Permante Command](EN|T_Command2)
 
 ## **Blacklist**
 

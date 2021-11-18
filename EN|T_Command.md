@@ -14,6 +14,7 @@
     e.g. !del !test
 ```
 ### **Internal commands**
+> These commands can only be triggered by moderators or the streamer
 ```
 !cadd !(command name) (text)
     e.g. !cadd !test This is a test

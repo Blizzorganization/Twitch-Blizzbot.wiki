@@ -16,6 +16,7 @@
     z.B !del !test
 ```
 ### **Interne Befehle**
+> Diese Befehle können nur von Moderatoren oder dem Streamer getriggert werden
 ```
 !cadd !(Befehlsname) (Text)  
     z.B !cadd !test Das ist ein Test

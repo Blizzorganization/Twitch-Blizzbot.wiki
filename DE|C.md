@@ -30,3 +30,7 @@ zeigt an: größe (kb o.ä.), Zeilen
 ```
 gibt die slash commands in discord frei
 ```
+## **Reload Funktion**
+```
+Lädt die Automessage.json und Links.txt neu in den Bot ein
+```

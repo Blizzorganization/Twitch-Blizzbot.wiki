@@ -16,16 +16,16 @@
 ### **Internal commands**
 > These commands can only be triggered by moderators or the streamer
 ```
-!cadd !(command name) (text)
-    e.g. !cadd !test This is a test
+!madd !(command name) (text)
+    e.g. !madd !test This is a test
 ```
 ```
-!cedit !(command name) (text)
-    e.g. !cedit!test This is a new text
+!medit !(command name) (text)
+    e.g. !medit!test This is a new text
 ```
 ```
-!cdel !(command name)
-    e.g. !cdel !test
+!mdel !(command name)
+    e.g. !mdel !test
 ```
 ## **Counter commands**
 

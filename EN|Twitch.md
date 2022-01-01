@@ -10,7 +10,7 @@
 
 ## **Alias**
 
-> **This section explains how to create an alias for a command. **
+> **This section explains how to create an alias for a command.**
 
 Here are commands: -> [Alias](EN|T_Alias)
 

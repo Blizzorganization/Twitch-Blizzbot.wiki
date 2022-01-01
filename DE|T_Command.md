@@ -19,15 +19,15 @@
 > Diese Befehle können nur von Moderatoren oder dem Streamer getriggert werden
 ```
 !cadd !(Befehlsname) (Text)  
-    z.B !cadd !test Das ist ein Test
+    z.B !madd !test Das ist ein Test
 ```
 ```
 !cedit !(Befehlsname) (Text)  
-    z.B !cedit !test Das ist ein neuer Text 
+    z.B !medit !test Das ist ein neuer Text 
 ```     
 ```
 !cdel !(Befehlsname)
-    z.B !cdel !test
+    z.B !mdel !test
 ```
 ## **Counter Befehle**
 

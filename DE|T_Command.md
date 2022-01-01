@@ -18,15 +18,15 @@
 ### **Interne Befehle**
 > Diese Befehle können nur von Moderatoren oder dem Streamer getriggert werden
 ```
-!cadd !(Befehlsname) (Text)  
+!madd !(Befehlsname) (Text)  
     z.B !madd !test Das ist ein Test
 ```
 ```
-!cedit !(Befehlsname) (Text)  
+!medit !(Befehlsname) (Text)  
     z.B !medit !test Das ist ein neuer Text 
 ```     
 ```
-!cdel !(Befehlsname)
+!mdel !(Befehlsname)
     z.B !mdel !test
 ```
 ## **Counter Befehle**

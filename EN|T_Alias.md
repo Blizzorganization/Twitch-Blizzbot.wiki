@@ -12,10 +12,10 @@
 ```
 ### **Mod command**
 ```
-!caddalias (new alias) (main command)
-    e.g. !caddalias !testing !test
+!maddalias (new alias) (main command)
+    e.g. !maddalias !testing !test
 ```
 ```
-!cdelalias (alias) (main command)
-    e.g. !cdelalias !testing !test
+!mdelalias (alias) (main command)
+    e.g. !mdelalias !testing !test
 ```

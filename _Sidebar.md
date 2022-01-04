@@ -12,7 +12,7 @@
 
 # English 
 
-> Konfiguration
+> Configuration
 * [config](EN|Configuration)
 
 > Commands

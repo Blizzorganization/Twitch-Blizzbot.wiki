@@ -33,7 +33,8 @@ To activate selected links in your chat just write in the links.txt the pages
 ```
 ### *TLDs that are not allowed to be typed*
 ```
-Here the TLDs can be entered that are automatically deleted by the bot unless they are built into the shared links
+Here the TLDs can be entered that are automatically deleted by the bot 
+unless they are built into the shared links
 ```
 ## **Discord**
 
@@ -60,11 +61,11 @@ because you have access to all data from the bot and the host system **
 ```
 blacklist -> The channel in which the blacklist is displayed is specified here
 ---
-commands -> In this channel the commands! top10 and! watchtime
+commands -> In this channel the commands !top10 and !watchtime
 ---
 relay -> Everything that is written in this channel is written as a bot in the Twitchchannel
 ---
-adminCommands -> All moderation commands can be executed in the channel (! addbl,! delbl,! blacklist,! eval,! mwatchtime,! mtime)
+adminCommands -> All moderation commands can be executed in the channel (!addbl, !delbl, !blacklist, !eval, !mwatchtime, !mtime)
 ```
 ## **Database**
 

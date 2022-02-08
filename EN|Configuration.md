@@ -31,6 +31,10 @@ Here you can specify how long the time between the automatic messages is in minu
 To activate selected links in your chat just write in the links.txt the pages
     e.g. clips.twitch.tv
 ```
+### *TLDs that are not allowed to be typed*
+```
+Here the TLDs can be entered that are automatically deleted by the bot unless they are built into the shared links
+```
 ## **Discord**
 
 ### **Basics**
@@ -50,8 +54,8 @@ watchtimechannel -> Here you have to enter the name from the Twitch part where t
 evalUsers -> Here you have to specify the user ID which Discord user should have all rights to the bot
     e.g. ["523963492408229888", "523963492408229888"]
 ```
-> **This allows you to run remote code and you should be careful who has access <br>
-because you have access to all data from the bot and the host system**
+> ** This allows you to run remote code and you should be careful who has access <br>
+because you have access to all data from the bot and the host system **
 ### **Channel**
 ```
 blacklist -> The channel in which the blacklist is displayed is specified here

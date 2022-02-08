@@ -33,7 +33,8 @@ Um Ausgewählte Link in deinem Chat zu Aktivieren schreibe einfach in die links.
 ```
 ### *TLDs die nicht die nicht geschreiben werden dürfen*
 ```
-Hier können die TLDs eingetragen werden die automatisch vom Bot gelöscht werden außer sie sind in den freigegebenen Links eingebaut
+Hier können die TLDs eingetragen werden die automatisch vom Bot gelöscht 
+werden außer sie sind in den freigegebenen Links eingebaut
 ```
 ## **Datenbank**
 

@@ -46,7 +46,7 @@
 !editcounter <name> inc (zahl)
     z.B !editcounter inc baum 1 
 ```
-> Ändert den wer um den sich der Counter erhöht
+> Ändert den wert um den sich der Counter erhöht
 ```
 !editcounter <name> val (zahl)
     z.B !editcounter val baum 1 

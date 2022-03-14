@@ -36,7 +36,7 @@ Um Ausgewählte Link in deinem Chat zu Aktivieren schreibe einfach in die links.
 Hier können die TLDs eingetragen werden die automatisch vom Bot gelöscht 
 werden außer sie sind in den freigegebenen Links eingebaut
 ```
-## **Datenbank**
+## **Discord**
 
 ### **Grundlegendes** 
 ```

@@ -16,8 +16,6 @@
 	!info
 ### **Zeigt an wie lange man dem Streamer zugesehen hat** 
 	!watchtime
-### **Setzt den Titel (Mod only)**
-	!settitle
 ### **Gibt einen kleinen Shoutout das den streamer der geraidet hat (Mod only)**
 	!shoutout
 ### **Rename Funktion**

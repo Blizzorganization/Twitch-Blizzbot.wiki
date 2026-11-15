@@ -1,24 +1,31 @@
-# **Welcome to the Twitch-Blizzbot wiki!**
-<br>
+# Blizzbot v2
 
-## **Deutsch**
+Blizzbot v2 ist ein deutschsprachiger **Twitch-Bot** mit Web-Dashboard und optionalem Discord-Bot.
+Technik: Node.js, Express, PostgreSQL, React/Vite (Dashboard), twurple (Twitch), discord.js.
 
-Die Grundlegenden Informationen finden sie in der -> [LIESMICH](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/README.md)
-<br>
+## Was kann der Bot?
 
-Die Lizenz finden sie in der -> [LIZENZ](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/LICENSE.md)
+- **Chat-Commands**: eingebaute Befehle, eigene Commands, Aliase, Zähler, Zitate
+- **Automessages** und **Timer**
+- **Alerts** für Sub, Resub, Bits, Raid, Gifts und Hype Train
+- **Moderation**: Blacklist, Link-Filter, Spam-Filter, `!permit`
+- **Community**: Level/XP, Punkte, Watchtime, Giveaways, Umfragen, Wetten, Rewards
+- **Dashboard** mit Rollen und Rechten pro Kanal, Audit-Log, Sicherung
+- **Discord-Bot** mit Slash-Commands
 
-<br>
-<br>
+## Schnellstart
 
+1. [[Installation]]
+2. [[Twitch-Anbindung]]
+3. [[Dashboard]]
 
-## **English**
+## Seitenübersicht
 
-
-The basic information can be found in -> [README](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/README.md) 
-<br>
-
-You can find the license in the -> [LICENSE](https://github.com/Blizzor/Twitch-Blizzbot/blob/master/LICENSE.md)
-
-<br>
-<br>
+| Thema | Seite |
+|---|---|
+| Einrichtung | [[Installation]], [[Konfiguration-env]], [[Twitch-Anbindung]] |
+| Chat | [[Chat-Commands]], [[Custom-Commands]], [[Automessages-und-Timer]], [[Alerts]] |
+| Moderation | [[Moderation]] |
+| Community | [[Community]] |
+| Verwaltung | [[Dashboard]], [[Discord]], [[Sicherung-und-Audit-Log]] |
+| Hilfe | [[Fehlersuche]] |

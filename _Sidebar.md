@@ -1,21 +1,24 @@
-[Homepage](Home)
+**[[Home]]**
 
-# Deutsch 
+**Einrichtung**
+- [[Installation]]
+- [[Konfiguration-env]]
+- [[Twitch-Anbindung]]
 
-> Konfiguration
-* [config](DE|Konfiguration)
+**Chat**
+- [[Chat-Commands]]
+- [[Custom-Commands]]
+- [[Automessages-und-Timer]]
+- [[Alerts]]
 
-> Commands
-* [Console](DE|Console)
-* [Discord](DE|Discord)
-* [Twitch](DE|Twitch)
+**Moderation & Community**
+- [[Moderation]]
+- [[Community]]
 
-# English 
+**Verwaltung**
+- [[Dashboard]]
+- [[Discord]]
+- [[Sicherung-und-Audit-Log]]
 
-> Configuration
-* [config](EN|Configuration)
-
-> Commands
-* [Console](EN|Console)
-* [Discord](EN|Discord)
-* [Twitch](EN|Twitch)
+**Hilfe**
+- [[Fehlersuche]]

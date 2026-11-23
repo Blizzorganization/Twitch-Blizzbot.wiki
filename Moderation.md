@@ -13,6 +13,7 @@ Dashboard: **Moderation → Blacklist / Filter / Auswertung**.
   - Emote-Spam (Standard > 10 Emotes)
   - Wiederholungen (Standard 3× in 60 s)
   - Zeichen-Spam (Standard 15 gleiche Zeichen oder 60 % Sonderzeichen)
+  - Erste-Nachricht-Filter (löscht Links in der allerersten Nachricht eines neuen Chatters)
 
 ## Link-Freigabe
 `!permit <Name>` (5 Min), `!permit <Name> 30m`, `!permit <Name> stream`; `!unpermit <Name>`. Maximal 12 Stunden. Auch im Dashboard unter **Filter → Link-Freigaben**.

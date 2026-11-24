@@ -5,7 +5,7 @@
 Chat → Commands hat die Unterreiter Command, Counter, Timer, Botcommands. Auf dem Handy erscheinen die Hauptreiter als Auswahlmenü und Listen als einklappbare Karten.
 
 ## Übersicht
-Zeigt Chat-Verbindung, Live-Status, Token, Module, Discord-Status und (für Admins) letzte Warnungen. Aktualisiert alle 15 Sekunden.
+Zeigt Chat-Verbindung, Live-Status, Token, Module, Discord-Status und (für Admins) letzte Warnungen. Aktualisiert alle 15 Sekunden. Eine gelbe Warnung erscheint, wenn ein Modul an ist, aber seine Liste leer ist (Verify-Mods, Blacklist, Automessages, Begrüßungen).
 
 ## Rollen
 | Rolle | Rechte |

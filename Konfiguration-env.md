@@ -14,6 +14,7 @@
 | `WEB_ENABLED`, `WEB_PORT` | Dashboard an/aus, Port (3080) |
 | `WEB_JWT_SECRET` | Pflicht, mind. 16 Zeichen, kein Platzhalter |
 | `WEB_ADMIN_TOKEN` | Ersteinrichtung und Notfallzugang |
+| `AUDIT_LOG_DAYS` | Aufbewahrung des Audit-Logs in Tagen (Standard 7, 1–365) |
 | `WEB_PUBLIC_URL` | Öffentliche Adresse (für Twitch-Rückkehr) |
 | `WEB_CORS_ORIGIN`, `WEB_TRUST_PROXY` | Optional; Proxy → `WEB_TRUST_PROXY=true` |
 | `DISCORD_ENABLED`, `DISCORD_TOKEN`, `DISCORD_CLIENT_ID` | Discord-Bot; alles andere pro Kanal im Dashboard, siehe [[Discord]] |
